@@ -1,0 +1,15 @@
+services:
+  postgres:
+    container_name: yassgres
+    image: 'postgres:latest'
+    environment:
+      - 'POSTGRES_DATABASE=school_db'
+      - 'POSTGRES_PASSWORD=yassinecoding'
+      - 'POSTGRES_USER=postgres'
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgresData:/var/lib/postgres/data
+
+volumes:
+    postgresData:
